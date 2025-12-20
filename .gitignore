@@ -1,0 +1,81 @@
+# Logs and recordings
+*.log
+*.wav
+*.mp3
+*.ogg
+logs/
+
+# SDR captures and IQ files
+*.dat
+*.raw
+*.iq
+*.cu8
+*.cs8
+captures/
+recordings/
+
+# Software configurations (may contain callsigns/personal info)
+*.ini
+*.cfg
+config/
+.config/
+
+# WSJT-X / FT8 files
+*.txt
+ALL.TXT
+wsjtx.log
+
+# Fldigi files
+*.xml
+fldigi_def.xml
+
+# APRS data
+*.pos
+
+# Antenna modeling files
+*.nec
+*.ez
+*.weq
+
+# Large binary files
+*.bin
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Node
+node_modules/
+package-lock.json
+
+# Personal info (callsigns, QTH, etc.)
+personal/
+my-*.md
+callsign.txt
