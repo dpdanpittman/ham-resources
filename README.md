@@ -242,7 +242,7 @@ This resource collection is provided for educational purposes under the MIT Lice
 
 ---
 
-**73 de [Your Callsign]**
+**73 de KG7TXS**
 
 *Last updated: 2025*
 
